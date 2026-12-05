@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "name": "Habbo Hook Store",
+  "plugins": [
+    {
+      "id": "click-tool",
+      "name": "Click Tool",
+      "author": "Femq",
+      "version": "1.0.0",
+      "description": "Clickthrough, shift-click use, toggle pacing, click recharger, client-side effects and anti-AFK.",
+      "longDescription": "Clicking helpers in one window. Turn on Enabled, then pick what you want.\n\nClickthrough: click through other users onto the tile behind them. Off, On (until you leave the room) or Always (switches on at your first step in every room).\n• Block sideloads: no head turn and no profile loads when you click a user while clickthrough is on.\n• Shift: no walk: holding Shift while clicking does not walk.\n\nEffect: Duck, Ghost, Bot or Mini on your own avatar. Only you see it. Keep in new room carries it over.\n\nFurni:\n• Block shift rotate: Shift-click does not rotate furni.\n• Shift-click = use: Shift-click uses furni anyone can use, or walks into a one-way gate.\n• Toggles are paced 110 ms apart (up to 3 queued) so fast clicks are not lost.\n• Recharger: use a furni once to pick it; it is toggled about every 1.4 s, timed to the room tick.\n\nOther: Anti-AFK sends a hidden whisper every few minutes; the echo is hidden.\n\nSends UseFurniture, EnterOneWayDoor and Whisper (anti-AFK). Shows YouArePlayingGame and AvatarEffect to your own client only.",
+      "images": [
+        "plugins/click-tool/card.png"
+      ],
+      "url": "plugins/click-tool/click-tool.hook",
+      "sha256": "95f31bd847c8c5fd4e3f5dc0e4904ddb79a1a53c8c53a08281c03c6d4012da45",
+      "source": "https://github.com/Femq/habbo-hook",
+      "permissions": {
+        "send": true,
+        "sends": [
+          "UseFurniture",
+          "EnterOneWayDoor",
+          "Whisper"
+        ],
+        "injects": [
+          "YouArePlayingGame",
+          "AvatarEffect"
+        ],
+        "rate": 1
+      },
+      "minExtVersion": "1.0.0",
+      "builds": [
+        "*"
+      ],
+      "changelog": []
+    },
+    {
+      "id": "xabbo",
+      "name": "Hook Tools",
+      "author": "Femq",
+      "version": "1.0.0",
+      "description": "Multi-tool: general toggles, room users, visitors, bans, furni, inventory, trading, friends, chat, wardrobe, game data, mimic and commands.",
+      "longDescription": "General: anti-idle, idle out, no turn, no walk (turn to tile), click-through, see yourself through furni, hide avatars, remember room passwords, let friends in at the door, no typing, always shout, mute all / bots / pets / pet commands / wired / respects / scratches, show respects and totals, no furni use, Ctrl+click furni for info / market price / hide instead of picking it up, drop or return hand items, anti-trade, click a user to kick / mute / ban / bounce, alerts (whisper, chat, friend chat, PM, entries, friend entries, OS notifications), block HC gift notification.\nRoom: users (mimic, profile, web profile, HabboWidgets, find, turn to, trade, copy, kick, mute 2/5/10/15, ban, bounce), visitors, bans (load, unban), furni list / grid / gifts (pick up, toggle, move, rotate, use, hide, show, find, market price), info.\nInventory: items and photos; place anywhere, in an area or on tiles; offer to trade; trade with yourself.\nFriends: online filter, follow, profile, remove.\nChat: room chat log that shows the colours and bold / italic / underline in incoming chat and wired messages, with filters and export.\nWardrobe: save looks, wear by double-click or from a figure string, import the in-game wardrobe, wear, rename, export / load.\nGame data: furni, texts, variables.\nMimic: copy a user's figure, motto, actions, dance, signs, effects, sitting, typing, talk, shout and whisper, optionally follow them by standing behind them, with delays for chat and actions; your own outfit comes back when it stops; pick them by clicking, from a list or from the Room user menu.\nSettings: intervals, moderation defaults, chat log options, data.\nCommands: :x :turn :ct :unmute :ban :bounce :motto :profile :group :goto :exit :find :pickup :eject :show :hide :sf :hf :cancel :fx :fxa :dropfx :mood :bg :mimic",
+      "url": "plugins/hook-tools/hook-tools.hook",
+      "sha256": "1042c3af6020eb38c5911d40956709c28a92367b5916680e52de94cd9718ec82",
+      "source": "https://github.com/Femq/habbo-hook",
+      "permissions": {
+        "send": true,
+        "sends": [
+          "LookTo",
+          "AvatarExpression",
+          "Chat",
+          "Shout",
+          "KickUser",
+          "MuteUser",
+          "UnmuteUser",
+          "BanUserWithDuration",
+          "UnbanUserFromRoom",
+          "GetBannedUsersFromRoom",
+          "LetUserIn",
+          "PassCarryItem",
+          "DropCarryItem",
+          "OpenTrading",
+          "CloseTrading",
+          "AddItemsToTrade",
+          "GetExtendedProfile",
+          "GetExtendedProfileByName",
+          "RemoveFriend",
+          "FollowFriend",
+          "UpdateFigureData",
+          "GetWardrobe",
+          "ChangeMotto",
+          "PickupObject",
+          "UseFurniture",
+          "MoveObject",
+          "PlaceObject",
+          "RequestFurniInventory",
+          "GetGuestRoom",
+          "OpenFlatConnection",
+          "Quit",
+          "AvatarEffectSelected",
+          "AvatarEffectActivated",
+          "RoomDimmerGetPresets",
+          "SetRoomBackgroundColorData",
+          "GetHabboGroupDetails",
+          "GetMarketplaceItemStats",
+          "Whisper",
+          "MoveAvatar",
+          "Dance",
+          "Sign",
+          "ChangePosture",
+          "StartTyping",
+          "CancelTyping"
+        ],
+        "injects": [
+          "YouArePlayingGame",
+          "ObjectAdd",
+          "ObjectRemove",
+          "ItemAdd",
+          "ItemRemove",
+          "Users",
+          "UserRemove",
+          "AvatarEffect"
+        ],
+        "rate": 7
+      },
+      "minExtVersion": "1.0.0",
+      "builds": [
+        "*"
+      ],
+      "changelog": [],
+      "images": [
+        "plugins/hook-tools/card.png"
+      ]
+    },
+    {
+      "id": "room-radar",
+      "name": "Room Radar",
+      "author": "Femq",
+      "version": "1.0.0",
+      "description": "Habbo Hook plugin: live room roster and join/leave activity log.",
+      "longDescription": "A Habbo Hook plugin (install from Mod Tools → Plugins → Store).\n\nRoom Radar keeps a live list of everyone in the room and an activity log of joins and leaves, with an optional notify when someone arrives or goes.\n\nRead-only: it never sends packets.",
+      "images": [
+        "plugins/room-radar/card.png"
+      ],
+      "url": "plugins/room-radar/room-radar.hook",
+      "sha256": "9927ff7e8c59d59ee0c8c131fa88f6f50d05ff468db7fbc6a4e1daa44e8cdc20",
+      "source": "https://github.com/Femq/habbo-hook-store",
+      "permissions": {
+        "send": false,
+        "sends": [],
+        "injects": []
+      },
+      "minExtVersion": "1.0.0",
+      "builds": [
+        "*"
+      ],
+      "changelog": []
+    },
+    {
+      "id": "visited-room-tracker",
+      "name": "Visited Room Tracker",
+      "author": "Femq",
+      "version": "1.0.0",
+      "description": "Tracks recently visited rooms and marks them in the navigator.",
+      "longDescription": "A Habbo Hook plugin (install from Mod Tools → Plugins → Store, or Import plugin).\n\nRemembers rooms you enter or open info for, keeps them for a configurable TTL (default 1 hour), and optionally marks those rooms in navigator search results by setting their door mode to the invisible-door icon.\n\nWindow: list of recent rooms with Go / clear / right-click actions. Persistence uses extension storage for this browser.\n\nNeeds Can send for navigator highlight (packet rewrite) and for OpenFlatConnection when you press Go.",
+      "images": [
+        "plugins/visited-room-tracker/card.png"
+      ],
+      "url": "plugins/visited-room-tracker/visited-room-tracker.hook",
+      "sha256": "0f9898f44c89bd78325e062f0d8b1e15b2e7b7f4f56847d83fb960e29f40d403",
+      "source": "https://github.com/Femq/habbo-hook-store",
+      "permissions": {
+        "send": true,
+        "sends": [
+          "OpenFlatConnection"
+        ],
+        "injects": [],
+        "rate": 1
+      },
+      "minExtVersion": "1.0.0",
+      "builds": [
+        "*"
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-05",
+          "notes": [
+            "First release: visit tracking, navigator highlight, room list UI"
+          ]
+        }
+      ]
+    }
+  ]
+}

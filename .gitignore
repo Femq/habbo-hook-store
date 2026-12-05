@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+
+# Plugin sources stay private; publish .hook only.
+plugins/*/*.js
