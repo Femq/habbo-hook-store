@@ -171,6 +171,42 @@
           ]
         }
       ]
+    },
+    {
+      "id": "furni-search",
+      "name": "Furni Search",
+      "author": "Femq",
+      "version": "1.4.0",
+      "description": "Watch for furni in rooms and look up marketplace averages on trades or double-click.",
+      "longDescription": "A Habbo Hook plugin (install from Mod Tools → Plugins → Store, or Import plugin).\n\nSearch furnidata by name or classname, keep a watch list, and get a local-only whisper (+ optional sound) when watched items are in the room. Floor tiles for watched floor items are highlighted.\n\nMarketplace: show averages on trades, look up a selected result manually, or look up the average when you double-click a floor/wall item in the room (optional). Single click and use are ignored. Lookups use GetMarketplaceItemStats with a silent 5s per-item rate limit.\n\nNeeds Can send for marketplace averages (GetMarketplaceItemStats).",
+      "images": [
+        "plugins/furni-search/card.png"
+      ],
+      "url": "plugins/furni-search/furni-search.hook",
+      "sha256": "4717ebfdd729b6419881c1034d6fdd0587c1463867cd09b82507418fe709cd15",
+      "source": "https://github.com/Femq/habbo-hook-store",
+      "permissions": {
+        "send": true,
+        "sends": [
+          "GetMarketplaceItemStats"
+        ],
+        "injects": [],
+        "rate": 1
+      },
+      "minExtVersion": "1.0.0",
+      "builds": [
+        "*"
+      ],
+      "changelog": [
+        {
+          "version": "1.4.0",
+          "date": "2026-12-05",
+          "notes": [
+            "Look up average on double-click only (no single click or use)",
+            "Room watch alerts, trade averages, activity log"
+          ]
+        }
+      ]
     }
   ]
 }
