@@ -207,6 +207,89 @@
           ]
         }
       ]
+    },
+    {
+      "id": "plant-manager",
+      "name": "Plant Manager",
+      "author": "Femq",
+      "version": "1.0.0",
+      "description": "Manage monster plants — treat, compost, breed, and place seeds.",
+      "longDescription": "A Habbo Hook plugin (install from Mod Tools → Plugins → Store, or Import plugin).\n\nDashboard for monster plants in the room: ages, breedable status, and wellbeing. Treat, compost, toggle breeding permission, breed pairs, plant seeds, and place inventory seeds (optional 1×1 stack tile).\n\nNeeds Can send for pet/plant actions and placing seeds (GetPetInfo, RespectPet, CompostPlant, TogglePetBreedingPermission, UseFurniture, BreedPets, PlaceObject, BuildersClubPlaceRoomItem, PickupObject, RequestFurniInventory).",
+      "images": [
+        "plugins/plant-manager/card.png"
+      ],
+      "url": "plugins/plant-manager/plant-manager.hook",
+      "sha256": "4f7c161f86b1514dad9d1978287035f2c42c24d2301351170a338a92c067e6bb",
+      "source": "https://github.com/Femq/habbo-hook-store",
+      "permissions": {
+        "send": true,
+        "sends": [
+          "GetPetInfo",
+          "RespectPet",
+          "CompostPlant",
+          "TogglePetBreedingPermission",
+          "UseFurniture",
+          "BreedPets",
+          "PlaceObject",
+          "BuildersClubPlaceRoomItem",
+          "PickupObject",
+          "RequestFurniInventory"
+        ],
+        "injects": [],
+        "rate": 6
+      },
+      "minExtVersion": "1.0.0",
+      "builds": [
+        "*"
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-05",
+          "notes": [
+            "First store release: treat, compost, breed, plant/place seeds"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stack-dropper",
+      "name": "Stack Dropper",
+      "author": "Femq",
+      "version": "1.0.0",
+      "description": "Mass-place floor items on a stack tile from inventory or Builders Club.",
+      "longDescription": "A Habbo Hook plugin (install from Mod Tools → Plugins → Store, or Import plugin).\n\nAfter you place one floor item, continues dropping more of the same type onto a stack tile with configurable spacing. Optional Builders Club search drop and custom stack height.\n\nNeeds Can send for placing and inventory (PlaceObject, BuildersClubPlaceRoomItem, PickupObject, RequestFurniInventory, SetCustomStackingHeight).",
+      "images": [
+        "plugins/stack-dropper/card.png"
+      ],
+      "url": "plugins/stack-dropper/stack-dropper.hook",
+      "sha256": "b3d13d38e887e5f22fedb28b6661c7758ab257163a03531598305cfb72309785",
+      "source": "https://github.com/Femq/habbo-hook-store",
+      "permissions": {
+        "send": true,
+        "sends": [
+          "PlaceObject",
+          "BuildersClubPlaceRoomItem",
+          "PickupObject",
+          "RequestFurniInventory",
+          "SetCustomStackingHeight"
+        ],
+        "injects": [],
+        "rate": 6
+      },
+      "minExtVersion": "1.0.0",
+      "builds": [
+        "*"
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-05",
+          "notes": [
+            "First store release: inventory/BC stack-tile mass place"
+          ]
+        }
+      ]
     }
   ]
 }
