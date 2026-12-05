@@ -141,7 +141,7 @@
       "id": "visited-room-tracker",
       "name": "Visited Room Tracker",
       "author": "Femq",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Tracks recently visited rooms and marks them in the navigator.",
       "longDescription": "A Habbo Hook plugin (install from Mod Tools → Plugins → Store, or Import plugin).\n\nRemembers rooms you enter or open info for, keeps them for a configurable TTL (default 1 hour), and optionally marks those rooms in navigator search results by setting their door mode to the invisible-door icon.\n\nWindow: list of recent rooms with Go / clear / right-click actions. Persistence uses extension storage for this browser.\n\nNeeds Can send for navigator highlight (packet rewrite) and for OpenFlatConnection when you press Go.",
       "images": [
