@@ -148,7 +148,7 @@
         "plugins/visited-room-tracker/card.png"
       ],
       "url": "plugins/visited-room-tracker/visited-room-tracker.hook",
-      "sha256": "0f9898f44c89bd78325e062f0d8b1e15b2e7b7f4f56847d83fb960e29f40d403",
+      "sha256": "a2701342a11b26ebf8396a14a75a6e24e368b3e0ff7bb41256fe234bfe701d3d",
       "source": "https://github.com/Femq/habbo-hook-store",
       "permissions": {
         "send": true,
@@ -163,6 +163,13 @@
         "*"
       ],
       "changelog": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "notes": [
+            "Runs in the background while Enabled (even with the window closed)"
+          ]
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-05",
