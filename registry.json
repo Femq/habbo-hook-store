@@ -38,11 +38,11 @@
       "id": "xabbo",
       "name": "Hook Tools",
       "author": "Femq",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Multi-tool: general toggles, room users, visitors, bans, furni, inventory, trading, friends, chat, wardrobe, game data, mimic and commands.",
       "longDescription": "General: anti-idle, idle out, no turn, no walk (turn to tile), click-through, see yourself through furni, hide avatars, remember room passwords, let friends in at the door, no typing, always shout, mute all / bots / pets / pet commands / wired / respects / scratches, show respects and totals, no furni use, Ctrl+click furni for info / market price / hide instead of picking it up, drop or return hand items, anti-trade, click a user to kick / mute / ban / bounce, alerts (whisper, chat, friend chat, PM, entries, friend entries, OS notifications), block HC gift notification.\nRoom: users (mimic, profile, web profile, HabboWidgets, find, turn to, trade, copy, kick, mute 2/5/10/15, ban, bounce), visitors, bans (load, unban), furni list / grid / gifts (pick up, toggle, move, rotate, use, hide, show, find, market price), info.\nInventory: items and photos; place anywhere, in an area or on tiles; offer to trade; trade with yourself.\nFriends: online filter, follow, profile, remove.\nChat: room chat log that shows the colours and bold / italic / underline in incoming chat and wired messages, with filters and export.\nWardrobe: save looks, wear by double-click or from a figure string, import the in-game wardrobe, wear, rename, export / load.\nGame data: furni, texts, variables.\nMimic: copy a user's figure, motto, actions, dance, signs, effects, sitting, typing, talk, shout and whisper, optionally follow them by standing behind them, with delays for chat and actions; your own outfit comes back when it stops; pick them by clicking, from a list or from the Room user menu.\nSettings: intervals, moderation defaults, chat log options, data.\nCommands: :x :turn :ct :unmute :ban :bounce :motto :profile :group :goto :exit :find :pickup :eject :show :hide :sf :hf :cancel :fx :fxa :dropfx :mood :bg :mimic",
       "url": "plugins/hook-tools/hook-tools.hook",
-      "sha256": "1042c3af6020eb38c5911d40956709c28a92367b5916680e52de94cd9718ec82",
+      "sha256": "f9a4add79e65c55a75b66412b0f55da217d70e09e5260875f40a4729ecc6caaf",
       "source": "https://github.com/Femq/habbo-hook",
       "permissions": {
         "send": true,
@@ -108,7 +108,15 @@
       "builds": [
         "*"
       ],
-      "changelog": [],
+      "changelog": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-06",
+          "notes": [
+            "Crisper avatar heads: habbo-imaging size=m with pixelated display (keeps hats; avoids blurry size=s crop)"
+          ]
+        }
+      ],
       "images": [
         "plugins/hook-tools/card.png"
       ]
@@ -304,6 +312,42 @@
           "date": "2026-12-05",
           "notes": [
             "First store release: inventory/BC stack-tile mass place"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "event-sender",
+      "name": "Event Sender",
+      "author": "Femq",
+      "version": "1.0.0",
+      "description": "Send a messenger message or room invite to selected online friends.",
+      "longDescription": "A Habbo Hook plugin (install from Mod Tools → Plugins → Store, or Import plugin).\n\nPick online friends, compose a message, and send via messenger (SendMsg, one packet per friend/line) or a room invite (SendRoomInvite, one packet for all selected ids). Open the window to use; closing it aborts an in-progress send.\n\nAvatar heads use habbo-imaging size=m (head only) with crisp pixelated display.\n\nNeeds Can send for SendMsg and SendRoomInvite.",
+      "images": [
+        "plugins/event-sender/card.png"
+      ],
+      "url": "plugins/event-sender/event-sender.hook",
+      "sha256": "3f0e091bc0caf5e4a218899567bf57006cabc0691b581ba6511fee3baee8e9a3",
+      "source": "https://github.com/Femq/habbo-hook-store",
+      "permissions": {
+        "send": true,
+        "sends": [
+          "SendMsg",
+          "SendRoomInvite"
+        ],
+        "injects": [],
+        "rate": 2
+      },
+      "minExtVersion": "1.0.0",
+      "builds": [
+        "*"
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "notes": [
+            "First store release: message or room invite to selected online friends"
           ]
         }
       ]
