@@ -183,14 +183,14 @@
       "id": "furni-search",
       "name": "Furni Search",
       "author": "Femq",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "description": "Watch for furni in rooms and look up marketplace averages on trades or double-click.",
-      "longDescription": "A Habbo Hook plugin (install from Mod Tools → Plugins → Store, or Import plugin).\n\nSearch furnidata by name or classname, keep a watch list, and get a local-only whisper (+ optional sound) when watched items are in the room. Floor tiles for watched floor items are highlighted.\n\nMarketplace: show averages on trades, look up a selected result manually, or look up the average when you double-click a floor/wall item in the room (optional). Single click and use are ignored. Lookups use GetMarketplaceItemStats with a silent 5s per-item rate limit.\n\nNeeds Can send for marketplace averages (GetMarketplaceItemStats).",
+      "longDescription": "A Habbo Hook plugin (install from Mod Tools → Plugins → Store, or Import plugin).\n\nSearch furnidata by name or classname, keep a watch list, and get a local-only whisper (+ optional sound) when watched items are in the room. Floor tiles for watched floor items are highlighted.\n\nMarketplace: optional Trade Value window on trades (You/Them totals + per-item list with furniture icons; does not write to native Habbo trade UI — toggle in Options), look up a selected result manually, or look up the average when you double-click a floor/wall item in the room (optional). Single click and use are ignored. Lookups use GetMarketplaceItemStats with a silent 5s per-item rate limit.\n\nNeeds Can send for marketplace averages (GetMarketplaceItemStats).",
       "images": [
         "plugins/furni-search/card.png"
       ],
       "url": "plugins/furni-search/furni-search.hook",
-      "sha256": "4717ebfdd729b6419881c1034d6fdd0587c1463867cd09b82507418fe709cd15",
+      "sha256": "6468cb6b4e12d636df092b9208ee8c36497a63d45d8c64c07e208cbb5e3d0162",
       "source": "https://github.com/Femq/habbo-hook-store",
       "permissions": {
         "send": true,
@@ -205,6 +205,16 @@
         "*"
       ],
       "changelog": [
+        {
+          "version": "1.4.1",
+          "date": "2026-12-06",
+          "notes": [
+            "Trade Value: Hook-only You/Them totals, balance line, icon+name+price rows (HabboVolter)",
+            "Auto-height Trade Value window; hide when trade ends; no native Habbo trade UI writes",
+            "Options toggle: Trade Value (show trade averages) — off skips window and trade marketplace fetches",
+            "Activity: no longer logs furnidata cached/loaded/failed lines"
+          ]
+        },
         {
           "version": "1.4.0",
           "date": "2026-12-05",
