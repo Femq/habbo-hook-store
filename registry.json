@@ -191,14 +191,14 @@
       "id": "furni-search",
       "name": "Furni Search",
       "author": "Femq",
-      "version": "1.4.1",
+      "version": "1.4.2",
       "description": "Watch for furni in rooms and look up marketplace averages on trades or double-click.",
       "longDescription": "A Habbo Hook plugin (install from Mod Tools → Plugins → Store, or Import plugin).\n\nSearch furnidata by name or classname, keep a watch list, and get a local-only whisper (+ optional sound) when watched items are in the room. Floor tiles for watched floor items are highlighted.\n\nMarketplace: optional Trade Value window on trades (You/Them totals + per-item list with furniture icons; does not write to native Habbo trade UI — toggle in Options), look up a selected result manually, or look up the average when you double-click a floor/wall item in the room (optional). Single click and use are ignored. Lookups use GetMarketplaceItemStats with a silent 5s per-item rate limit.\n\nNeeds Can send for marketplace averages (GetMarketplaceItemStats).",
       "images": [
         "plugins/furni-search/card.png"
       ],
       "url": "plugins/furni-search/furni-search.hook",
-      "sha256": "6468cb6b4e12d636df092b9208ee8c36497a63d45d8c64c07e208cbb5e3d0162",
+      "sha256": "cabf5c6d4b33b975d24968098db78239dbc4f8fbdedfb6272500b6e06742fa12",
       "source": "https://github.com/Femq/habbo-hook-store",
       "permissions": {
         "send": true,
@@ -213,6 +213,13 @@
         "*"
       ],
       "changelog": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-06",
+          "notes": [
+            "Added images to furni: search results, watch list, and Trade Value use Habbo inventory-style icons"
+          ]
+        },
         {
           "version": "1.4.1",
           "date": "2026-12-06",
@@ -281,14 +288,14 @@
       "id": "stack-dropper",
       "name": "Stack Dropper",
       "author": "Femq",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Mass-place floor items on a stack tile from inventory or Builders Club.",
       "longDescription": "A Habbo Hook plugin (install from Mod Tools → Plugins → Store, or Import plugin).\n\nAfter you place one floor item, continues dropping more of the same type onto a stack tile with configurable spacing. Optional Builders Club search drop and custom stack height.\n\nNeeds Can send for placing and inventory (PlaceObject, BuildersClubPlaceRoomItem, PickupObject, RequestFurniInventory, SetCustomStackingHeight).",
       "images": [
         "plugins/stack-dropper/card.png"
       ],
       "url": "plugins/stack-dropper/stack-dropper.hook",
-      "sha256": "b3d13d38e887e5f22fedb28b6661c7758ab257163a03531598305cfb72309785",
+      "sha256": "ba66ba46f49119854285b8354deb2d26373fcdfd87064546c0a4c1f3db5ed31f",
       "source": "https://github.com/Femq/habbo-hook-store",
       "permissions": {
         "send": true,
@@ -307,6 +314,13 @@
         "*"
       ],
       "changelog": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-06",
+          "notes": [
+            "Added images to furni: BC Search shows Habbo inventory-style icons"
+          ]
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-05",
