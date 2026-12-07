@@ -370,14 +370,14 @@
       "id": "user-adder",
       "name": "User Adder",
       "author": "Femq",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Send friend requests to users in the current room (paced delay; ignore list).",
-      "longDescription": "A Habbo Hook plugin (install from Mod Tools → Plugins → Store, or Import plugin).\n\nWhen On, sends RequestFriend to eligible users in the current room at a configurable delay (default 500 ms). Skips yourself, names on the ignore list, and people already on your friends list. One request pass per room visit (resets when you change rooms).\n\nSession-only: open the window to run; closing it stops the queue. Users added is a session notify log (not persisted). Ignore list is saved.\n\nNeeds Can send for RequestFriend.",
+      "longDescription": "A Habbo Hook plugin (install from Mod Tools → Plugins → Store, or Import plugin).\n\nWhen On, sends RequestFriend to eligible users in the current room at a configurable delay (default 500 ms). Skips yourself, names on the ignore list, and people already on your friends list. Optional No repeat requests skips anyone already requested within a cooldown (default 24 hours, adjustable). One request pass per room visit (resets when you change rooms).\n\nSession-only: open the window to run; closing it stops the queue. Users added is a session notify log (not persisted). Ignore list and recent-request cooldown map are saved.\n\nNeeds Can send for RequestFriend.",
       "images": [
         "plugins/user-adder/card.png"
       ],
       "url": "plugins/user-adder/user-adder.hook",
-      "sha256": "bba8d9507e6fa7b1685f1a54f722ec5e00bb2d5dfe4134136c88aef4d6834db8",
+      "sha256": "441e0446d1edd7af09d6350d564712e88a66f508478f3a95965f48083073f59d",
       "source": "https://github.com/Femq/habbo-hook-store",
       "permissions": {
         "send": true,
@@ -392,6 +392,13 @@
         "*"
       ],
       "changelog": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-07",
+          "notes": [
+            "No repeat requests: skip the same person for a configurable cooldown (default 24 hours)"
+          ]
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-06",
