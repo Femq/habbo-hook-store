@@ -244,14 +244,14 @@
       "id": "plant-manager",
       "name": "Plant Manager",
       "author": "Femq",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Manage monster plants — treat, compost, breed, and place seeds.",
-      "longDescription": "A Habbo Hook plugin (install from Mod Tools → Plugins → Store, or Import plugin).\n\nDashboard for monster plants in the room: ages, breedable status, and wellbeing. Treat, compost, toggle breeding permission, breed pairs, plant seeds, and place inventory seeds (optional 1×1 stack tile).\n\nNeeds Can send for pet/plant actions and placing seeds (GetPetInfo, RespectPet, CompostPlant, TogglePetBreedingPermission, UseFurniture, BreedPets, PlaceObject, BuildersClubPlaceRoomItem, PickupObject, RequestFurniInventory).",
+      "longDescription": "A Habbo Hook plugin (install from Mod Tools → Plugins → Store, or Import plugin).\n\nDashboard for monster plants in the room: ages, breedable status, and wellbeing. Treat, compost, toggle breeding permission, breed pairs, self-breed your own plants (random, same rarity/level/breed, best first, high + low, manual), plant seeds, and place inventory seeds (optional 1×1 stack tile).\n\nNeeds Can send for pet/plant actions and placing seeds (GetPetInfo, RespectPet, CompostPlant, TogglePetBreedingPermission, UseFurniture, BreedPets, PlaceObject, BuildersClubPlaceRoomItem, PickupObject, RequestFurniInventory).",
       "images": [
         "plugins/plant-manager/card.png"
       ],
       "url": "plugins/plant-manager/plant-manager.hook",
-      "sha256": "4f7c161f86b1514dad9d1978287035f2c42c24d2301351170a338a92c067e6bb",
+      "sha256": "b4cc0da73be47e3b57bc8db307e0ebfc56b7166fa64cc76da5d54e1d24cd403d",
       "source": "https://github.com/Femq/habbo-hook-store",
       "permissions": {
         "send": true,
@@ -275,6 +275,16 @@
         "*"
       ],
       "changelog": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-10",
+          "notes": [
+            "Added Self-breed: pair your own plants by Random, Same rarity, Same level, Same breed, Best first, High + low or Manual",
+            "Self-breed Preview",
+            "Plants that already bred are skipped",
+            "Auto-accept ignores cancelled breed requests"
+          ]
+        },
         {
           "version": "1.0.0",
           "date": "2026-12-05",
