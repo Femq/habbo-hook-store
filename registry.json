@@ -407,6 +407,27 @@
           ]
         }
       ]
+    },
+    {
+      "id": "room-annotator",
+      "name": "Room Screenshot Annotator",
+      "author": "Femq",
+      "version": "1.0.5",
+      "description": "Draw, label, save, and capture notes over a Habbo room.",
+      "longDescription": "Take a screenshot of the room, then draw, highlight, add shapes, arrows and text on it. Annotations are saved per room.\n\nExport your board as JSON or SVG, or save the annotated room as a PNG. Read-only: it never sends packets.\n\nNeeds Hook Packet Tools 1.5.1 or newer (Plugin API 6).",
+      "url": "plugins/room-annotator/room-annotator.hook",
+      "sha256": "a379b8c8d6261d28a851c6b5f849e693152fd6536afdda100d60a6a7581512d2",
+      "source": "https://github.com/Femq/habbo-hook-store",
+      "permissions": {
+        "send": false,
+        "sends": [],
+        "injects": []
+      },
+      "minExtVersion": "1.5.1",
+      "builds": [
+        "*"
+      ],
+      "changelog": []
     }
   ]
 }
