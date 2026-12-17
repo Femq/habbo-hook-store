@@ -16,6 +16,7 @@ An illustrative registry with one plugin (the `sha256` must be the real hash of 
       "author": "Femq",
       "version": "1.0.0",
       "description": "One line for the card.",
+      "icon": "plugins/example-plugin/icon.png",
       "longDescription": "Shown in the details. Line breaks are kept.",
       "images": [
         "plugins/example-plugin/card.png"
@@ -52,6 +53,7 @@ The files for that entry sit in the repo like this:
 registry.json
 plugins/example-plugin/example-plugin.hook
 plugins/example-plugin/card.png
+plugins/example-plugin/icon.png
 ```
 
 ## Top level
@@ -71,6 +73,7 @@ plugins/example-plugin/card.png
 | `description` | no | One line for the card (200 chars) |
 | `longDescription` | no | The full text in the details view. Line breaks are kept (8000 chars) |
 | `images` | no | Up to 6 PNG/JPG paths or https URLs. The first is the card image. 360×168 looks best |
+| `icon` | no | The plugin's icon in the Store: a path relative to `registry.json` such as `plugins/<id>/icon.png`, an `https://` URL, or a `data:image/...` URI. PNG/JPG/WebP/GIF/SVG, max 128 KB. A square 40×40–64×64 image with a transparent background looks best. Without it the Store shows a beveled badge with the first letter of the name. Standalone `.js` / `.hook` plugins can also set `// @icon` in their header |
 | `url` | yes | The plugin file (`.hook`): a path relative to `registry.json`, or an absolute https URL |
 | `sha256` | yes | Lowercase hex SHA-256 of the exact bytes at `url` |
 | `source` | yes | Public GitHub repo with the plugin's source, `https://github.com/<user>/<repo>`. Shown as **View source** in the Store |
@@ -126,6 +129,7 @@ Entries without `id`, `name`, `version`, `url` or `sha256` are skipped by the cl
 registry.json
 plugins/<id>/<id>.hook     the plugin (one file)
 plugins/<id>/card.png      images, referenced from "images"
+plugins/<id>/icon.png      optional icon, referenced from "icon"
 ```
 Use paths relative to `registry.json` so the list keeps working from a fork or a different URL.
 
@@ -135,4 +139,4 @@ Plugins ship as `.hook` only: the source packed into one compressed container (`
 ## Tools
 - `node scripts/hash.js` rewrites the `sha256` of every entry whose `url` is a local path (or `node scripts/hash.js <file>` prints one hash).
 - `node scripts/pack.js <source.js> -o plugins/<id>/<id>.hook` packs a plugin into its `.hook`.
-- `node scripts/validate.js` checks everything above that can be checked offline: JSON, required fields, unique ids, a GitHub `source`, files and images exist, hash, `@id` / `@version`, and that a sending plugin declares `send`.
+- `node scripts/validate.js` checks everything above that can be checked offline: JSON, required fields, unique ids, a GitHub `source`, files, images and icons exist, hash, `@id` / `@version`, and that a sending plugin declares `send`.

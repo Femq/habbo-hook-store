@@ -25,4 +25,6 @@ jobs:
       - run: node scripts/validate.js
 ```
 
+The check also covers an optional `icon` in each entry: a path inside the repo to a PNG/JPG/WebP/GIF/SVG of at most 128 KB, an `https://` URL, or a `data:image/...` URI.
+
 Optionally make it required: Settings → Branches → add a rule for `main` → require the **validate** check.

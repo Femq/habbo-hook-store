@@ -1,4 +1,4 @@
-// node scripts/validate.js: checks registry.json (JSON, required fields, unique ids, local files and their sha256).
+// node scripts/validate.js: checks registry.json (JSON, required fields, unique ids, local files and their sha256, optional icons).
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const root = path.join(__dirname, '..'), errors = [];
 const fail = m => errors.push(m);
@@ -20,6 +20,23 @@ for (const e of Array.isArray(reg.plugins) ? reg.plugins : []) {
   for (const k of ['images', 'builds', 'changelog']) if (e[k] != null && !Array.isArray(e[k])) fail(`${t} ${k} must be a list`);
   const local = u => u && !/^https?:/i.test(u);
   for (const img of e.images || []) if (local(img) && !fs.existsSync(path.join(root, img))) fail(`${t} image not found: ${img}`);
+  if (e.icon != null) {
+    const ic = e.icon, show = JSON.stringify(typeof ic === 'string' ? ic.slice(0, 80) : ic);
+    if (typeof ic !== 'string' || !ic.trim()) fail(t + ' icon must be a non-empty string');
+    else if (/^https:/i.test(ic)) {
+      if (!/^https:\/\/[^\s"'<>\\]+$/i.test(ic) || ic.length > 2048) fail(t + ' icon URL must be https:// with no spaces or quotes, max 2048 characters: ' + show);
+    } else if (/^data:/i.test(ic)) {
+      if (!/^data:image\/(png|jpeg|jpg|webp|gif|svg\+xml)[;,]/i.test(ic) || ic.length > 92000) fail(t + ' icon data URI must be data:image/(png|jpeg|jpg|webp|gif|svg+xml), max 92000 characters');
+    } else if (/^[a-z][a-z0-9+.-]*:/i.test(ic) || /^[\/\\]/.test(ic) || ic.includes('\\') || ic.split('/').includes('..')) {
+      fail(t + ' icon must be a path inside the repo (e.g. plugins/<id>/icon.png), an https:// URL, or a data:image/... URI: ' + show);
+    } else if (!/\.(png|jpe?g|webp|gif|svg)$/i.test(ic)) {
+      fail(t + ' icon must be a .png, .jpg, .jpeg, .webp, .gif or .svg file: ' + show);
+    } else {
+      const f = path.resolve(root, ic);
+      if (!f.startsWith(path.resolve(root) + path.sep) || !fs.existsSync(f) || !fs.statSync(f).isFile()) fail(t + ' icon not found: ' + ic);
+      else if (fs.statSync(f).size > 131072) fail(t + ' icon is over 128 kB: ' + ic);
+    }
+  }
   if (!/^https:\/\/(www\.)?github\.com\/[\w.-]+\/[\w.-]+(\/\S*)?$/i.test(String(e.source || ''))) fail(`${t} source must be a public https://github.com/<user>/<repo> URL`);
   if (e.url && !/\.hook$/i.test(e.url)) fail(`${t} url must point at a .hook file`);
   if (local(e.url)) {

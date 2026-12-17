@@ -33,6 +33,7 @@ git checkout -b add-my-plugin
 mkdir plugins/my-plugin
 node scripts/pack.js ~/my-plugin.js -o plugins/my-plugin/my-plugin.hook   # the plugin
 cp ~/card.png plugins/my-plugin/card.png             # optional image, 360x168
+cp ~/icon.png plugins/my-plugin/icon.png             # optional icon, 40x40-64x64; set "icon": "plugins/my-plugin/icon.png"
 ```
 Point `url` at the `.hook`. Add the entry to the `plugins` list in `registry.json` (copy the one in [docs/FORMAT.md](docs/FORMAT.md) and edit it), then:
 ```
