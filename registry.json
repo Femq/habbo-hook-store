@@ -438,6 +438,46 @@
         "*"
       ],
       "changelog": []
+    },
+    {
+      "id": "sticky-stacker",
+      "name": "Sticky Stacker",
+      "author": "Femq",
+      "version": "1.0.0",
+      "description": "Merges sticky note pads in inventory into one stack per type with true total count.",
+      "longDescription": "A Habbo Hook background plugin (install from Mod Tools -> Plugins -> Store).\n\nAutomatically merges all sticky note pads of the same type in your inventory into a single stack showing the true total count across all pads. Runs silently in the background with no window.\n\nPlacing notes drains partial pads first while keeping placement mode uninterrupted, and picking up stickies updates the total right away. Disabling or unloading the plugin restores individual pads client-side.\n\nNeeds Can send to redirect PlacePostIt to real pads and update inventory tiles client-side (FurniListAddOrUpdate, FurniListRemove, FurniListRemoveMultiple).",
+      "icon": "plugins/sticky-stacker/icon.png",
+      "images": [
+        "plugins/sticky-stacker/card.png"
+      ],
+      "url": "plugins/sticky-stacker/sticky-stacker.hook",
+      "sha256": "51d826331a4378e0b25fc698a784ec7bff7f99b092372cd360dc665df429b064",
+      "source": "https://github.com/Femq/habbo-hook-store",
+      "permissions": {
+        "send": true,
+        "sends": [
+          "PlacePostIt"
+        ],
+        "injects": [
+          "FurniListAddOrUpdate",
+          "FurniListRemove",
+          "FurniListRemoveMultiple"
+        ],
+        "rate": 2
+      },
+      "minExtVersion": "1.5.3",
+      "builds": [
+        "*"
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-20",
+          "notes": [
+            "First store release: client-side sticky note stacking with true totals, live place/pickup updates, and background mode"
+          ]
+        }
+      ]
     }
   ]
 }
