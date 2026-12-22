@@ -521,6 +521,45 @@
           ]
         }
       ]
+    },
+    {
+      "id": "wired-inspect",
+      "name": "Wired Inspect",
+      "author": "Femq",
+      "version": "1.2.0",
+      "description": "Inspect Wired stacks with isometric previews, Signal Flow mapping, inline variable values, pulsing highlights, and Camera Focus.",
+      "longDescription": "A Habbo Hook plugin (install from Mod Tools -> Plugins -> Store).\n\nInspect every Wired stack in the room with real .hab isometric stack previews and ordered layers (triggers, effects, conditions, selectors, extras, and variables).\n\nSignal Flow & Wiring: visualize where Send Signal, Receive Signal, and Call Another Stack signals come from and go to. Captures wiring passively as you open Wired boxes, or use one-click silent Scan All Signals to map the entire room.\n\nVariables & Room Tools:\n- Inline Wired variable names and live values displayed directly on variable boxes.\n- Toggleable pulsing red in-room furni highlight for any selected stack or target furni.\n- Optional cinematic camera pan and zoom onto any selected stack or target furni.\n\nNeeds Can send for Scan All Signals (Open) and injects WiredFurniHighlight and CinematicWired client-side.",
+      "icon": "plugins/wired-inspect/icon.png",
+      "images": [
+        "plugins/wired-inspect/card.png"
+      ],
+      "url": "plugins/wired-inspect/wired-inspect.hook",
+      "sha256": "7067fd35dc18e0c99af8e3d37ed38c59418c8dccda632011240ca0a9d3b4b3d9",
+      "source": "https://github.com/Femq/habbo-hook-store",
+      "permissions": {
+        "send": true,
+        "sends": [
+          "Open"
+        ],
+        "injects": [
+          "WiredFurniHighlight",
+          "CinematicWired"
+        ],
+        "rate": 7
+      },
+      "minExtVersion": "1.5.4",
+      "builds": [
+        "*"
+      ],
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-22",
+          "notes": [
+            "First store release: isometric Wired stack inspector, room-wide Signal Flow mapping, inline variable values, pulsing red highlights, and cinematic Camera Focus"
+          ]
+        }
+      ]
     }
   ]
 }
