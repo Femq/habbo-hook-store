@@ -526,21 +526,22 @@
       "id": "wired-inspect",
       "name": "Wired Inspect",
       "author": "Femq",
-      "version": "1.2.1",
-      "description": "Inspect Wired stacks with isometric previews, Signal Flow mapping, inline variable values, pulsing highlights, and Camera Focus.",
-      "longDescription": "A Habbo Hook plugin (install from Mod Tools -> Plugins -> Store).\n\nInspect every Wired stack in the room with real .hab isometric stack previews and ordered layers (triggers, effects, conditions, selectors, extras, and variables).\n\nSignal Flow & Wiring: visualize where Send Signal, Receive Signal, and Call Another Stack signals come from and go to. Captures wiring passively as you open Wired boxes, or use one-click silent Scan All Signals to map the entire room.\n\nVariables & Room Tools:\n- Inline Wired variable names and live values displayed directly on variable boxes.\n- Toggleable pulsing red in-room furni highlight for any selected stack or target furni.\n- Optional cinematic camera pan and zoom onto any selected stack or target furni.\n\nNeeds Can send for Scan All Signals (Open) and injects WiredFurniHighlight and CinematicWired client-side.",
+      "version": "1.3.0",
+      "description": "Inspect Wired stacks with an interactive sprite Graph view, execution animation, and PNG/SVG/HTML export.",
+      "longDescription": "A Habbo Hook plugin (install from Mod Tools -> Plugins -> Store).\n\nInspect every Wired stack in the room with real .hab isometric stack previews and ordered layers (triggers, effects, conditions, selectors, extras, and variables).\n\nSignal Flow & Wiring: visualize where Send Signal, Receive Signal, and Call Another Stack signals come from and go to. Captures wiring passively as you open Wired boxes, or use one-click silent Scan All Signals to map the entire room.\n\nVariables & Room Tools:\n- Inline Wired variable names and live values displayed directly on variable boxes.\n- Toggleable pulsing red in-room furni highlight for any selected stack or target furni.\n- Optional cinematic camera pan and zoom onto any selected stack or target furni.\n\nGraph & Export:\n- Interactive Graph view showing the actual stacked Wired furniture, connected by Call Stack, Signal, antenna, variable, and Wired UI links.\n- Play or trace animated execution flow, and click any box to view its settings in a Habbo-style Wired window.\n- Export the graph as a high-resolution PNG, scalable SVG, or standalone interactive HTML file.\n\nScan All loads the entire room, its variables, and sprites in one pass. Filter the Stacks view by Wired category or antenna.\n\nNeeds Can send for Scan All (Open, WiredUIGetConfiguration, WiredGetAllVariablesDiffs) and injects WiredFurniHighlight and CinematicWired client-side.",
       "icon": "plugins/wired-inspect/icon.png",
       "images": [
         "plugins/wired-inspect/card.png"
       ],
       "url": "plugins/wired-inspect/wired-inspect.hook",
-      "sha256": "b0b760242a70dec64d6bfe69def076b7ca26a1528e700ac5cdba2da5cfb17b0d",
+      "sha256": "a8be6c8efc2c74e2a7cf6cb69bf7fc35d696b968bea431d0ac56d161a066577b",
       "source": "https://github.com/Femq/habbo-hook-store",
       "permissions": {
         "send": true,
         "sends": [
           "Open",
-          "WiredUIGetConfiguration"
+          "WiredUIGetConfiguration",
+          "WiredGetAllVariablesDiffs"
         ],
         "injects": [
           "WiredFurniHighlight",
@@ -553,6 +554,18 @@
         "*"
       ],
       "changelog": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-29",
+          "notes": [
+            "Added an interactive Graph view rendering the actual stacked Wired furniture, with pan, zoom, drag, and Dark/Light themes",
+            "Added Call Stack, Signal, antenna, variable, and Wired UI connections, with Play and Trace execution animations",
+            "Added Habbo-style Wired windows showing each box's settings and selected furniture",
+            "Added PNG, SVG, and standalone interactive HTML graph exports",
+            "Scan All now loads every Wired box, variable, and sprite needed for the graph and exports",
+            "Added individual antennas and category filters for Triggers, Effects, Conditions, Selectors, Extras, Variables, UI, Antennas, Links, and Contracts"
+          ]
+        },
         {
           "version": "1.2.1",
           "date": "2026-12-29",
