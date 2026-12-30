@@ -526,7 +526,7 @@
       "id": "wired-inspect",
       "name": "Wired Inspect",
       "author": "Femq",
-      "version": "1.3.4",
+      "version": "1.3.5",
       "description": "Inspect Wired stacks with an interactive sprite Graph view, execution animation, and PNG/SVG/HTML export.",
       "longDescription": "A Habbo Hook plugin (install from Mod Tools -> Plugins -> Store).\n\nInspect every Wired stack in the room with real .hab isometric stack previews and ordered layers (triggers, effects, conditions, selectors, extras, and variables).\n\nSignal Flow & Wiring: visualize where Send Signal, Receive Signal, and Call Another Stack signals come from and go to. Captures wiring passively as you open Wired boxes, or use one-click silent Scan All Signals to map the entire room.\n\nVariables & Room Tools:\n- Inline Wired variable names and live values displayed directly on variable boxes.\n- Toggleable pulsing red in-room furni highlight for any selected stack or target furni.\n- Optional cinematic camera pan and zoom onto any selected stack or target furni.\n\nGraph & Export:\n- Interactive Graph view showing the actual stacked Wired furniture, connected by Call Stack, Signal, antenna, variable, and Wired UI links.\n- Play or trace animated execution flow, and click any box to view its settings in a Habbo-style Wired window.\n- Export the graph as a high-resolution PNG, scalable SVG, or standalone interactive HTML file.\n\nScan All loads new or changed Wired boxes, variables, and sprites, reusing saved scans for each room. Use the rescan button to scan the entire room again. Filter the Stacks view by Wired category or antenna.\n\nNeeds Can send for Scan All (Open, WiredUIGetConfiguration, WiredGetAllVariablesDiffs) and injects WiredFurniHighlight and CinematicWired client-side.",
       "icon": "plugins/wired-inspect/icon.png",
@@ -534,7 +534,7 @@
         "plugins/wired-inspect/card.png"
       ],
       "url": "plugins/wired-inspect/wired-inspect.hook",
-      "sha256": "2438dd8e3ba77d85eaf95cd02d29fc535e8faead1f4c9e172d81eac183a1a0b8",
+      "sha256": "ca4e5db7b2f940a9df6f02e03430f40cf90a94690e8b462f1d25a9179eefd1fd",
       "source": "https://github.com/Femq/habbo-hook-store",
       "permissions": {
         "send": true,
